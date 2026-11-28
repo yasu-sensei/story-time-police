@@ -1,1 +1,516 @@
-window.STP_QUESTIONS={"mountain":[{"id":"place","person":"world","x":22,"y":28,"label":"やま","record":"むかし、きこりの ふうふが すんでいた いっけんやは、山おくに あった。","question":"家は どこに ありますか。","answer":"やまおく","hint":"44ページの はじめを よもう。","changed":false,"accepted":["山おく"],"evidenceTitle":"山おくの いっけんや","evidenceText":"きこりの ふうふは 山おくに すんでいた。"},{"id":"people","person":"world","x":52,"y":48,"label":"いえ","record":"山おくの いっけんやには、きこりの ふうふが すんでいた。","question":"どんな しごとの 人ですか。","answer":"きこり","hint":"44ページの はじめを よもう。","changed":false,"evidenceTitle":"きこりの ふうふ","evidenceText":"山おくの いっけんやに きこりの ふうふが すんでいた。"},{"id":"trick","person":"tanuki","x":76,"y":67,"label":"たぬき","record":"たぬきは ほとんど まいばん きこりの いえに やってきたが、何も しなかった。","question":"たぬきは いえに やってきて、どう したのでしょう。","answer":"いたずら","hint":"44ページの おわりから 45ページの はじめ。","changed":true,"repair":"たぬきは ほとんど まいばん やってきて、□□□□を した。","evidenceTitle":"たぬきの いたずら","evidenceText":"たぬきは ほとんど まいばん やってきて、いたずらを した。"},{"id":"trap","person":"wood","x":27,"y":76,"label":"きこり","record":"たぬきが ほとんど まいばん いたずらを するので、きこりは なにも しなかった。","question":"ほとんど まいばん いたずらを された きこりは、どう したのでしょう。","answer":"わな","hint":"45ページの はじめを よもう。","changed":true,"repair":"きこりは □□を しかけた。","evidenceTitle":"きこりの わな","evidenceText":"たぬきが いたずらを するので、きこりは わなを しかけた。"}]};
+window.STP_QUESTIONS={
+  "mountain": [
+    {
+      "id": "place",
+      "person": "world",
+      "x": 22,
+      "y": 28,
+      "label": "やま",
+      "record": "むかし、きこりの ふうふが すんでいた いっけんやは、山おくに あった。",
+      "question": "家は どこに ありますか。",
+      "answer": "やまおく",
+      "hint": "44ページの はじめを よもう。",
+      "changed": false,
+      "accepted": [
+        "山おく"
+      ],
+      "evidenceTitle": "山おくの いっけんや",
+      "evidenceText": "きこりの ふうふは 山おくに すんでいた。",
+      "keywords": [
+        "山おく"
+      ]
+    },
+    {
+      "id": "people",
+      "person": "world",
+      "x": 52,
+      "y": 48,
+      "label": "いえ",
+      "record": "山おくの いっけんやには、きこりの ふうふが すんでいた。",
+      "question": "どんな しごとの 人ですか。",
+      "answer": "きこり",
+      "hint": "44ページの はじめを よもう。",
+      "changed": false,
+      "evidenceTitle": "きこりの ふうふ",
+      "evidenceText": "山おくの いっけんやに きこりの ふうふが すんでいた。",
+      "keywords": [
+        "きこりの ふうふ"
+      ]
+    },
+    {
+      "id": "trick",
+      "person": "tanuki",
+      "x": 76,
+      "y": 67,
+      "label": "たぬき",
+      "record": "たぬきは まいばんのように きこりの いえに やってきたが、何も しなかった。",
+      "question": "たぬきは いえに やってきて、どう したのでしょう。",
+      "answer": "いたずら",
+      "hint": "44ページの おわりから 45ページの はじめ。",
+      "changed": true,
+      "repair": "たぬきは まいばんのように やってきて、□□□□を した。",
+      "evidenceTitle": "たぬきの いたずら",
+      "evidenceText": "たぬきは まいばんのように やってきて、いたずらを した。",
+      "keywords": [
+        "まいばんのように",
+        "いたずら"
+      ]
+    },
+    {
+      "id": "trap",
+      "person": "wood",
+      "x": 27,
+      "y": 76,
+      "label": "きこり",
+      "record": "たぬきが まいばんのように いたずらを するので、きこりは なにも しなかった。",
+      "question": "まいばんのように いたずらを された きこりは、どう したのでしょう。",
+      "answer": "わな",
+      "hint": "45ページの はじめを よもう。",
+      "changed": true,
+      "repair": "きこりは □□を しかけた。",
+      "evidenceTitle": "きこりの わな",
+      "evidenceText": "たぬきが いたずらを するので、きこりは わなを しかけた。",
+      "keywords": [
+        "わなを しかけた"
+      ]
+    }
+  ],
+  "moon": [
+    {
+      "id": "moonEyes",
+      "person": "tanuki",
+      "x": 18,
+      "y": 25,
+      "label": "目玉",
+      "record": "たぬきの 目玉は うごかなかった。",
+      "answer": "くるりくるり",
+      "changed": true,
+      "repair": "くりくりした 目玉は □□□□□□と まわった。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "46ページを よもう。",
+      "evidenceTitle": "目玉 の きろく",
+      "evidenceText": "くりくりした 目玉が、糸車に あわせて くるりくるりと まわった。",
+      "keywords": [
+        "くりくり",
+        "くるりくるり"
+      ]
+    },
+    {
+      "id": "moonMimic",
+      "person": "tanuki",
+      "x": 72,
+      "y": 28,
+      "label": "かげ",
+      "record": "たぬきは ただ たっていた。",
+      "answer": "まね",
+      "changed": true,
+      "repair": "たぬきは 糸車を まわす □□を した。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "46ページを よもう。",
+      "evidenceTitle": "かげ の きろく",
+      "evidenceText": "たぬきは 糸車を まわす まねを した。",
+      "keywords": [
+        "まね"
+      ]
+    },
+    {
+      "id": "moonLaugh",
+      "person": "wife",
+      "x": 22,
+      "y": 65,
+      "label": "おかみさん",
+      "record": "おかみさんは おこって 糸車を とめた。",
+      "answer": "だまって",
+      "changed": true,
+      "repair": "おもわず ふきだしそうに なったが、□□□□ 糸車を まわした。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "46ページを よもう。",
+      "evidenceTitle": "おかみさん の きろく",
+      "evidenceText": "おかみさんは おもわず ふきだしそうに なったが、だまって 糸車を まわした。",
+      "keywords": [
+        "おもわず",
+        "ふきだしそう",
+        "だまって"
+      ]
+    },
+    {
+      "id": "moonRepeat",
+      "person": "tanuki",
+      "x": 76,
+      "y": 65,
+      "label": "まいばん",
+      "record": "たぬきは 一どだけ まねを した。",
+      "answer": "まいばん",
+      "changed": true,
+      "repair": "□□□□ まいばん、まねを くりかえした。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "47ページを よもう。",
+      "evidenceTitle": "まいばん の きろく",
+      "evidenceText": "たぬきは まいばん まいばん、糸車の まねを くりかえした。",
+      "keywords": [
+        "まいばん まいばん",
+        "くりかえした"
+      ]
+    },
+    {
+      "id": "moonCute",
+      "person": "wife",
+      "x": 50,
+      "y": 85,
+      "label": "ことば",
+      "record": "おかみさんは いたずらものの たぬきを かわいいと おもった。",
+      "answer": "かわいい",
+      "changed": false,
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "47ページを よもう。",
+      "evidenceTitle": "ことば の きろく",
+      "evidenceText": "おかみさんは「いたずらもんだが、かわいいな。」と いった。",
+      "keywords": [
+        "いたずらもんだが",
+        "かわいいな"
+      ]
+    }
+  ],
+  "trap": [
+    {
+      "id": "trapCry",
+      "person": "world",
+      "x": 20,
+      "y": 22,
+      "label": "さけびごえ",
+      "record": "ある ばん、こやの うらで さけびごえが した。",
+      "answer": "キャーッ",
+      "changed": false,
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "47ページを よもう。",
+      "evidenceTitle": "さけびごえ の きろく",
+      "evidenceText": "こやの うらで キャーッという さけびごえが した。",
+      "keywords": [
+        "キャーッ"
+      ]
+    },
+    {
+      "id": "trapWalk",
+      "person": "wife",
+      "x": 73,
+      "y": 24,
+      "label": "おかみさん",
+      "record": "おかみさんは いそいで みに いった。",
+      "answer": "こわごわ",
+      "changed": true,
+      "repair": "おかみさんは □□□□ いって みた。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "48ページを よもう。",
+      "evidenceTitle": "おかみさん の きろく",
+      "evidenceText": "おかみさんは こわごわ いって みた。",
+      "keywords": [
+        "こわごわ"
+      ]
+    },
+    {
+      "id": "trapCaught",
+      "person": "tanuki",
+      "x": 50,
+      "y": 48,
+      "label": "たぬき",
+      "record": "いつもの たぬきが わなに かかっていた。",
+      "answer": "わな",
+      "changed": false,
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "48ページを よもう。",
+      "evidenceTitle": "たぬき の きろく",
+      "evidenceText": "いつもの たぬきが わなに かかっていた。",
+      "keywords": [
+        "いつもの",
+        "わな"
+      ]
+    },
+    {
+      "id": "trapPity",
+      "person": "wife",
+      "x": 20,
+      "y": 77,
+      "label": "ことば",
+      "record": "おかみさんは いいきみだと いった。",
+      "answer": "かわいそうに",
+      "changed": true,
+      "repair": "おかみさんは □□□□□□ と いった。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "48ページを よもう。",
+      "evidenceTitle": "ことば の きろく",
+      "evidenceText": "おかみさんは かわいそうに と いい、たぬきじるに されることを しんぱいした。",
+      "keywords": [
+        "かわいそうに",
+        "たぬきじる"
+      ]
+    },
+    {
+      "id": "trapFree",
+      "person": "wife",
+      "x": 77,
+      "y": 77,
+      "label": "わな",
+      "record": "おかみさんは たぬきを そのままに した。",
+      "answer": "にがして",
+      "changed": true,
+      "repair": "おかみさんは たぬきを □□□□ やった。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "48ページを よもう。",
+      "evidenceTitle": "わな の きろく",
+      "evidenceText": "おかみさんは たぬきを にがして やった。",
+      "keywords": [
+        "にがして"
+      ]
+    }
+  ],
+  "winter": [
+    {
+      "id": "winterLeaves",
+      "person": "world",
+      "x": 20,
+      "y": 25,
+      "label": "木の は",
+      "record": "木の はが おちて、ふゆが きた。",
+      "answer": "ふゆ",
+      "changed": false,
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "48ページを よもう。",
+      "evidenceTitle": "木の は の きろく",
+      "evidenceText": "山の 木の はが おちて、ふゆが やってきた。",
+      "keywords": [
+        "木の は",
+        "ふゆ"
+      ]
+    },
+    {
+      "id": "winterVillage",
+      "person": "wood",
+      "x": 70,
+      "y": 60,
+      "label": "ふうふ",
+      "record": "ゆきが ふりはじめても、ふうふは 山に のこった。",
+      "answer": "むら",
+      "changed": true,
+      "repair": "ゆきが ふりはじめると、ふうふは □□へ 下りた。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "49ページを よもう。",
+      "evidenceTitle": "ふうふ の きろく",
+      "evidenceText": "ゆきが ふりはじめると、きこりの ふうふは 村へ 下りた。",
+      "keywords": [
+        "村",
+        "ゆき"
+      ],
+      "accepted": [
+        "村"
+      ]
+    }
+  ],
+  "spring": [
+    {
+      "id": "springReturn",
+      "person": "world",
+      "x": 20,
+      "y": 20,
+      "label": "きせつ",
+      "record": "ふうふは ふゆに 山おくへ もどった。",
+      "answer": "はる",
+      "changed": true,
+      "repair": "□□に なって、ふうふは 山おくの こやに もどった。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "49ページを よもう。",
+      "evidenceTitle": "きせつ の きろく",
+      "evidenceText": "はるに なって、ふうふは 山おくの こやに もどった。",
+      "keywords": [
+        "はる"
+      ]
+    },
+    {
+      "id": "springYarn",
+      "person": "world",
+      "x": 25,
+      "y": 60,
+      "label": "糸の たば",
+      "record": "白い 糸の たばが 少しだけ あった。",
+      "answer": "やまのように",
+      "changed": true,
+      "repair": "白い 糸の たばが □□□□□□ つんで あった。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "50ページを よもう。",
+      "evidenceTitle": "糸の たば の きろく",
+      "evidenceText": "白い 糸の たばが 山のように つんで あった。",
+      "keywords": [
+        "白い 糸",
+        "山のように"
+      ],
+      "accepted": [
+        "山のように"
+      ]
+    },
+    {
+      "id": "springWheel",
+      "person": "world",
+      "x": 77,
+      "y": 55,
+      "label": "糸車",
+      "record": "糸車には まきかけた 糸が あった。",
+      "answer": "糸",
+      "changed": false,
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "50ページを よもう。",
+      "evidenceTitle": "糸車 の きろく",
+      "evidenceText": "ほこりだらけの はずの 糸車に、まきかけた 糸が あった。",
+      "keywords": [
+        "まきかけた 糸"
+      ]
+    },
+    {
+      "id": "springSurprise",
+      "person": "wife",
+      "x": 75,
+      "y": 22,
+      "label": "おかみさん",
+      "record": "おかみさんは 何も おどろかなかった。",
+      "answer": "あっと",
+      "changed": true,
+      "repair": "とを あけた おかみさんは □□□ おどろいた。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "49ページを よもう。",
+      "evidenceTitle": "おかみさん の きろく",
+      "evidenceText": "おかみさんは あっと おどろき、ふしぎな ことだと おもった。",
+      "keywords": [
+        "あっと",
+        "ふしぎな"
+      ]
+    }
+  ],
+  "spin": [
+    {
+      "id": "spinSound",
+      "person": "world",
+      "x": 20,
+      "y": 20,
+      "label": "音",
+      "record": "糸車の まわる 音が きこえた。",
+      "answer": "音",
+      "changed": false,
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "50ページを よもう。",
+      "evidenceTitle": "音 の きろく",
+      "evidenceText": "キーカラカラ、キークルクルと 糸車の 音が きこえた。",
+      "keywords": [
+        "キーカラカラ",
+        "キークルクル"
+      ]
+    },
+    {
+      "id": "spinPeek",
+      "person": "wife",
+      "x": 20,
+      "y": 68,
+      "label": "おかみさん",
+      "record": "おかみさんは 大きな 音を たてて のぞいた。",
+      "answer": "そっと",
+      "changed": true,
+      "repair": "びっくりした おかみさんは □□□ のぞいた。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "51ページを よもう。",
+      "evidenceTitle": "おかみさん の きろく",
+      "evidenceText": "おかみさんは びっくりして ふりむき、そっと のぞいた。",
+      "keywords": [
+        "びっくりして",
+        "そっと"
+      ]
+    },
+    {
+      "id": "spinSkill",
+      "person": "tanuki",
+      "x": 75,
+      "y": 45,
+      "label": "手つき",
+      "record": "たぬきは 糸を つむぐのが へただった。",
+      "answer": "じょうずな",
+      "changed": true,
+      "repair": "たぬきは □□□□□ 手つきで 糸を つむいだ。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "51ページを よもう。",
+      "evidenceTitle": "手つき の きろく",
+      "evidenceText": "いつかの たぬきが、じょうずな 手つきで 糸を つむいでいた。",
+      "keywords": [
+        "じょうずな 手つき"
+      ]
+    },
+    {
+      "id": "spinBundle",
+      "person": "tanuki",
+      "x": 75,
+      "y": 80,
+      "label": "糸の たば",
+      "record": "たぬきは 糸を つむぎおわると、そのままに した。",
+      "answer": "とおり",
+      "changed": true,
+      "repair": "いつも おかみさんが していた □□□に、糸を たばねた。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "52ページを よもう。",
+      "evidenceTitle": "糸の たば の きろく",
+      "evidenceText": "たぬきは いつも おかみさんが していた とおりに、糸を たばねて つみかさねた。",
+      "keywords": [
+        "いつも おかみさんが していた とおり"
+      ]
+    }
+  ],
+  "frozen": [
+    {
+      "id": "endNotice",
+      "person": "tanuki",
+      "x": 20,
+      "y": 25,
+      "label": "気づいたこと",
+      "record": "たぬきは おかみさんが のぞいているのに 気が ついた。",
+      "answer": "気",
+      "changed": false,
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "52ページを よもう。",
+      "evidenceTitle": "気づいたこと の きろく",
+      "evidenceText": "たぬきは おかみさんが のぞいているのに 気が ついた。",
+      "keywords": [
+        "気が ついた"
+      ]
+    },
+    {
+      "id": "endJump",
+      "person": "tanuki",
+      "x": 76,
+      "y": 35,
+      "label": "とび下りる",
+      "record": "たぬきは ぴょこんと そとに とび下りた。",
+      "answer": "ぴょこんと",
+      "changed": false,
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "52ページを よもう。",
+      "evidenceTitle": "とび下りる の きろく",
+      "evidenceText": "たぬきは ぴょこんと そとに とび下りた。",
+      "keywords": [
+        "ぴょこんと"
+      ]
+    },
+    {
+      "id": "endDance",
+      "person": "tanuki",
+      "x": 70,
+      "y": 75,
+      "label": "かえりかた",
+      "record": "たぬきは しょんぼりして かえった。",
+      "answer": "ぴょんぴょこ",
+      "changed": true,
+      "repair": "うれしくて たまらないと いうように、□□□□□□ おどりながら かえった。",
+      "question": "きょうかしょの ことばで なおそう。",
+      "hint": "52ページを よもう。",
+      "evidenceTitle": "かえりかた の きろく",
+      "evidenceText": "たぬきは うれしくて たまらないと いうように、ぴょんぴょこ おどりながら かえった。",
+      "keywords": [
+        "うれしくて たまらない",
+        "ぴょんぴょこ"
+      ]
+    }
+  ]
+};
