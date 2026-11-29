@@ -1,0 +1,1 @@
+window.STP_STORIES=[{id:"01",title:"たぬきの 糸車",ready:true},{id:"02",title:"おおきな かぶ",ready:false},{id:"03",title:"やくそく",ready:false}];
