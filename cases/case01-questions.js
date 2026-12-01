@@ -103,13 +103,17 @@ window.STP_QUESTIONS = {
       "label": "かげ",
       "record": "たぬきは 糸車の まねを した。",
       "answer": "糸車をまわすまね",
-      "changed": false,
+      "changed": true,
       "question": "たぬきは どんな まねを したのかな。きょうかしょの ことばで なおそう。",
-      "hint": "46・47ページを よもう。",
+      "hint": "47ページを よもう。何を する まねを したのかな。",
       "evidenceTitle": "かげ の きろく",
       "evidenceText": "たぬきは 糸車を まわす まねを した。",
       "keywords": [
         "糸車を まわす まね"
+      ],
+      "repair": "たぬきは、まいばん まいばん やって きて、□□□□□□□□を くりかえしました。",
+      "accepted": [
+        "いとぐるまをまわすまね"
       ]
     },
     {
