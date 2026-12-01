@@ -708,7 +708,7 @@ window.STP_CASE = {
       "background": "backgrounds/008-frozen-cottage",
       "label": "CASE 01 ― 止まった ものがたり ―",
       "speaker": "しれいかん",
-      "line": "前の ばめんに もどって、じけんの なぞを とくんだ！",
+      "line": "まずは 前の 6つの ばめんを しらべよう。さいごの ばめんは、その あとだ！",
       "portrait": "006-commander",
       "mode": "freeze",
       "effect": "none",
