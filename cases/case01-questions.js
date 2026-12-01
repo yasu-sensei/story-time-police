@@ -292,9 +292,9 @@ window.STP_QUESTIONS={
       "y": 60,
       "label": "ふうふ",
       "record": "ゆきが ふりはじめても、ふうふは 山に のこった。",
-      "answer": "むら",
+      "answer": "村",
       "changed": true,
-      "repair": "ゆきが ふりはじめると、ふうふは □□へ 下りた。",
+      "repair": "ゆきが ふりはじめると、ふうふは □へ 下りた。",
       "question": "きょうかしょの ことばで なおそう。",
       "hint": "49ページを よもう。",
       "evidenceTitle": "ふうふ の きろく",
@@ -304,7 +304,7 @@ window.STP_QUESTIONS={
         "ゆき"
       ],
       "accepted": [
-        "村"
+        "むら"
       ]
     }
   ],
