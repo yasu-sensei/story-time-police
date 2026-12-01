@@ -1,4 +1,4 @@
-window.STP_QUESTIONS={
+window.STP_QUESTIONS = {
   "mountain": [
     {
       "id": "place",
@@ -6,7 +6,7 @@ window.STP_QUESTIONS={
       "x": 22,
       "y": 28,
       "label": "やま",
-      "record": "むかし、きこりの ふうふが すんでいた いっけんやは、山おくに あった。",
+      "record": "むかし、きこりの ふうふが すんでいた 一けんやは、山おくに あった。",
       "question": "家は どこに ありますか。",
       "answer": "やまおく",
       "hint": "44ページの はじめを よもう。",
@@ -26,13 +26,13 @@ window.STP_QUESTIONS={
       "x": 52,
       "y": 48,
       "label": "いえ",
-      "record": "山おくの いっけんやには、きこりの ふうふが すんでいた。",
+      "record": "山おくの 一けんやには、きこりの ふうふが すんでいた。",
       "question": "どんな しごとの 人ですか。",
       "answer": "きこり",
       "hint": "44ページの はじめを よもう。",
       "changed": false,
       "evidenceTitle": "きこりの ふうふ",
-      "evidenceText": "山おくの いっけんやに きこりの ふうふが すんでいた。",
+      "evidenceText": "山おくの 一けんやに きこりの ふうふが すんでいた。",
       "keywords": [
         "きこりの ふうふ"
       ]
@@ -85,7 +85,7 @@ window.STP_QUESTIONS={
       "record": "たぬきの 目玉は うごかなかった。",
       "answer": "くるりくるり",
       "changed": true,
-      "repair": "くりくりした 目玉は □□□□□□と まわった。",
+      "repair": "二つの 目玉も、□□□□□□と まわりました。",
       "question": "きょうかしょの ことばで なおそう。",
       "hint": "46ページを よもう。",
       "evidenceTitle": "目玉 の きろく",
@@ -145,7 +145,7 @@ window.STP_QUESTIONS={
       "record": "たぬきは 一どだけ まねを した。",
       "answer": "まいばん",
       "changed": true,
-      "repair": "□□□□ まいばん、まねを くりかえした。",
+      "repair": "たぬきは、□□□□ まいばん やって きて、糸車を まわす まねを くりかえしました。",
       "question": "きょうかしょの ことばで なおそう。",
       "hint": "47ページを よもう。",
       "evidenceTitle": "まいばん の きろく",
@@ -256,7 +256,7 @@ window.STP_QUESTIONS={
       "record": "おかみさんは たぬきを そのままに した。",
       "answer": "にがして",
       "changed": true,
-      "repair": "おかみさんは たぬきを □□□□ やった。",
+      "repair": "たぬきを □□□□ やりました。",
       "question": "きょうかしょの ことばで なおそう。",
       "hint": "48ページを よもう。",
       "evidenceTitle": "わな の きろく",
@@ -294,11 +294,11 @@ window.STP_QUESTIONS={
       "record": "ゆきが ふりはじめても、ふうふは 山に のこった。",
       "answer": "村",
       "changed": true,
-      "repair": "ゆきが ふりはじめると、ふうふは □へ 下りた。",
+      "repair": "ゆきが ふりはじめると、きこりの ふうふは □へ 下りて いきました。",
       "question": "きょうかしょの ことばで なおそう。",
       "hint": "49ページを よもう。",
       "evidenceTitle": "ふうふ の きろく",
-      "evidenceText": "ゆきが ふりはじめると、きこりの ふうふは 村へ 下りた。",
+      "evidenceText": "ゆきが ふりはじめると、きこりの ふうふは 村へ 下りて いきました。",
       "keywords": [
         "村",
         "ゆき"
@@ -318,7 +318,7 @@ window.STP_QUESTIONS={
       "record": "ふうふは ふゆに 山おくへ もどった。",
       "answer": "はる",
       "changed": true,
-      "repair": "□□に なって、ふうふは 山おくの こやに もどった。",
+      "repair": "□□に なって、また、きこりの ふうふは、山おくの こやに もどって きました。",
       "question": "きょうかしょの ことばで なおそう。",
       "hint": "49ページを よもう。",
       "evidenceTitle": "きせつ の きろく",
@@ -334,9 +334,9 @@ window.STP_QUESTIONS={
       "y": 60,
       "label": "糸の たば",
       "record": "白い 糸の たばが 少しだけ あった。",
-      "answer": "やまのように",
+      "answer": "山のように",
       "changed": true,
-      "repair": "白い 糸の たばが □□□□□□ つんで あった。",
+      "repair": "白い 糸の たばが □□□□□ つんで あった。",
       "question": "きょうかしょの ことばで なおそう。",
       "hint": "50ページを よもう。",
       "evidenceTitle": "糸の たば の きろく",
@@ -346,7 +346,7 @@ window.STP_QUESTIONS={
         "山のように"
       ],
       "accepted": [
-        "山のように"
+        "やまのように"
       ]
     },
     {
@@ -361,7 +361,7 @@ window.STP_QUESTIONS={
       "question": "きょうかしょの ことばで なおそう。",
       "hint": "50ページを よもう。",
       "evidenceTitle": "糸車 の きろく",
-      "evidenceText": "ほこりだらけの はずの 糸車に、まきかけた 糸が あった。",
+      "evidenceText": "ほこりだらけの はずの 糸車には、まきかけた 糸まで かかって います。",
       "keywords": [
         "まきかけた 糸"
       ]
@@ -433,7 +433,7 @@ window.STP_QUESTIONS={
       "record": "たぬきは 糸を つむぐのが へただった。",
       "answer": "じょうずな",
       "changed": true,
-      "repair": "たぬきは □□□□□ 手つきで 糸を つむいだ。",
+      "repair": "いつかの たぬきが、□□□□□ 手つきで、糸を つむいで いるのでした。",
       "question": "きょうかしょの ことばで なおそう。",
       "hint": "51ページを よもう。",
       "evidenceTitle": "手つき の きろく",
@@ -485,13 +485,13 @@ window.STP_QUESTIONS={
       "x": 76,
       "y": 35,
       "label": "とび下りる",
-      "record": "たぬきは ぴょこんと そとに とび下りた。",
+      "record": "たぬきは ぴょこんと そとに とび下りました。",
       "answer": "ぴょこんと",
       "changed": false,
       "question": "きょうかしょの ことばで なおそう。",
       "hint": "52ページを よもう。",
       "evidenceTitle": "とび下りる の きろく",
-      "evidenceText": "たぬきは ぴょこんと そとに とび下りた。",
+      "evidenceText": "たぬきは ぴょこんと そとに とび下りました。",
       "keywords": [
         "ぴょこんと"
       ]
